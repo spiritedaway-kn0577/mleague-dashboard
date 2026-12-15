@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 07:33:04",
+  "last_updated": "2026-12-15 11:56:23",
   "matches": [
     {
       "date": "2026-09-14",
@@ -5998,6 +5998,156 @@
           "player": "鈴木優",
           "score": -54.4,
           "image": "images/players/鈴木優.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "round": 1,
+      "players": [
+        {
+          "rank": 1,
+          "player": "滝沢和典",
+          "score": 59.0,
+          "image": "images/players/滝沢和典.png"
+        },
+        {
+          "rank": 2,
+          "player": "尻無濱航",
+          "score": 14.6,
+          "image": "images/players/尻無濱航.png"
+        },
+        {
+          "rank": 3,
+          "player": "鈴木大介",
+          "score": -7.4,
+          "image": "images/players/鈴木大介.png"
+        },
+        {
+          "rank": 4,
+          "player": "醍醐大",
+          "score": -66.2,
+          "image": "images/players/醍醐大.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "round": 2,
+      "players": [
+        {
+          "rank": 1,
+          "player": "HIRO柴田",
+          "score": 61.1,
+          "image": "images/players/HIRO柴田.png"
+        },
+        {
+          "rank": 2,
+          "player": "鈴木たろう",
+          "score": 9.7,
+          "image": "images/players/鈴木たろう.png"
+        },
+        {
+          "rank": 3,
+          "player": "瑞原明奈",
+          "score": -23.7,
+          "image": "images/players/瑞原明奈.png"
+        },
+        {
+          "rank": 4,
+          "player": "日向藍子",
+          "score": -47.1,
+          "image": "images/players/日向藍子.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "round": 3,
+      "players": [
+        {
+          "rank": 1,
+          "player": "堀慎吾",
+          "score": 55.8,
+          "image": "images/players/堀慎吾.png"
+        },
+        {
+          "rank": 2,
+          "player": "高宮まり",
+          "score": 8.8,
+          "image": "images/players/高宮まり.png"
+        },
+        {
+          "rank": 3,
+          "player": "佐野ひなこ",
+          "score": -17.5,
+          "image": "images/players/佐野ひなこ.png"
+        },
+        {
+          "rank": 4,
+          "player": "中田花奈",
+          "score": -47.1,
+          "image": "images/players/中田花奈.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "round": 4,
+      "players": [
+        {
+          "rank": 1,
+          "player": "白鳥翔",
+          "score": 65.9,
+          "image": "images/players/白鳥翔.png"
+        },
+        {
+          "rank": 2,
+          "player": "朝倉康心",
+          "score": 10.8,
+          "image": "images/players/朝倉康心.png"
+        },
+        {
+          "rank": 3,
+          "player": "石井一馬",
+          "score": -17.4,
+          "image": "images/players/石井一馬.png"
+        },
+        {
+          "rank": 4,
+          "player": "浅見真紀",
+          "score": -59.3,
+          "image": "images/players/浅見真紀.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "round": 1,
+      "players": [
+        {
+          "rank": 1,
+          "player": "鈴木大介",
+          "score": 60.3,
+          "image": "images/players/鈴木大介.png"
+        },
+        {
+          "rank": 2,
+          "player": "内川幸太郎",
+          "score": 9.8,
+          "image": "images/players/内川幸太郎.png"
+        },
+        {
+          "rank": 3,
+          "player": "醍醐大",
+          "score": -20.6,
+          "image": "images/players/醍醐大.png"
+        },
+        {
+          "rank": 4,
+          "player": "HIRO柴田",
+          "score": -49.5,
+          "image": "images/players/HIRO柴田.png"
         }
       ]
     }
