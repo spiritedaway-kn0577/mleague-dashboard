@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 11:56:23",
+  "last_updated": "2026-12-16 07:20:04",
   "matches": [
     {
       "date": "2026-09-14",
@@ -6148,6 +6148,96 @@
           "player": "HIRO柴田",
           "score": -49.5,
           "image": "images/players/HIRO柴田.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "round": 2,
+      "players": [
+        {
+          "rank": 1,
+          "player": "萩原聖人",
+          "score": 69.2,
+          "image": "images/players/萩原聖人.png"
+        },
+        {
+          "rank": 2,
+          "player": "渡辺太",
+          "score": 13.2,
+          "image": "images/players/渡辺太.png"
+        },
+        {
+          "rank": 3,
+          "player": "多井隆晴",
+          "score": -22.1,
+          "image": "images/players/多井隆晴.png"
+        },
+        {
+          "rank": 4,
+          "player": "岡田紗佳",
+          "score": -60.3,
+          "image": "images/players/岡田紗佳.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "round": 3,
+      "players": [
+        {
+          "rank": 1,
+          "player": "勝又健志",
+          "score": 55.9,
+          "image": "images/players/勝又健志.png"
+        },
+        {
+          "rank": 2,
+          "player": "茅森早香",
+          "score": 10.1,
+          "image": "images/players/茅森早香.png"
+        },
+        {
+          "rank": 3,
+          "player": "下石戟",
+          "score": -13.6,
+          "image": "images/players/下石戟.png"
+        },
+        {
+          "rank": 4,
+          "player": "三浦智博",
+          "score": -52.4,
+          "image": "images/players/三浦智博.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "round": 4,
+      "players": [
+        {
+          "rank": 1,
+          "player": "尻無濱航",
+          "score": 67.2,
+          "image": "images/players/尻無濱航.png"
+        },
+        {
+          "rank": 2,
+          "player": "浅見真紀",
+          "score": 4.4,
+          "image": "images/players/浅見真紀.png"
+        },
+        {
+          "rank": 3,
+          "player": "本田朋広",
+          "score": -20.6,
+          "image": "images/players/本田朋広.png"
+        },
+        {
+          "rank": 4,
+          "player": "白鳥翔",
+          "score": -51.0,
+          "image": "images/players/白鳥翔.png"
         }
       ]
     }
