@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 07:20:04",
+  "last_updated": "2026-12-17 19:37:57",
   "matches": [
     {
       "date": "2026-09-14",
@@ -6238,6 +6238,126 @@
           "player": "白鳥翔",
           "score": -51.0,
           "image": "images/players/白鳥翔.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "round": 1,
+      "players": [
+        {
+          "rank": 1,
+          "player": "東城りお",
+          "score": 71.7,
+          "image": "images/players/東城りお.png"
+        },
+        {
+          "rank": 2,
+          "player": "朝倉康心",
+          "score": 3.5,
+          "image": "images/players/朝倉康心.png"
+        },
+        {
+          "rank": 3,
+          "player": "堀慎吾",
+          "score": -18.3,
+          "image": "images/players/堀慎吾.png"
+        },
+        {
+          "rank": 4,
+          "player": "松本吉弘",
+          "score": -56.9,
+          "image": "images/players/松本吉弘.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "round": 2,
+      "players": [
+        {
+          "rank": 1,
+          "player": "竹内元太",
+          "score": 65.8,
+          "image": "images/players/竹内元太.png"
+        },
+        {
+          "rank": 2,
+          "player": "伊達朱里紗",
+          "score": 16.3,
+          "image": "images/players/伊達朱里紗.png"
+        },
+        {
+          "rank": 3,
+          "player": "萩原聖人",
+          "score": -25.9,
+          "image": "images/players/萩原聖人.png"
+        },
+        {
+          "rank": 4,
+          "player": "勝又健志",
+          "score": -56.2,
+          "image": "images/players/勝又健志.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "round": 3,
+      "players": [
+        {
+          "rank": 1,
+          "player": "仲林圭",
+          "score": 62.3,
+          "image": "images/players/仲林圭.png"
+        },
+        {
+          "rank": 2,
+          "player": "阿久津翔太",
+          "score": 10.4,
+          "image": "images/players/阿久津翔太.png"
+        },
+        {
+          "rank": 3,
+          "player": "中田花奈",
+          "score": -13.5,
+          "image": "images/players/中田花奈.png"
+        },
+        {
+          "rank": 4,
+          "player": "日向藍子",
+          "score": -59.2,
+          "image": "images/players/日向藍子.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "round": 4,
+      "players": [
+        {
+          "rank": 1,
+          "player": "瀬戸熊直樹",
+          "score": 63.4,
+          "image": "images/players/瀬戸熊直樹.png"
+        },
+        {
+          "rank": 2,
+          "player": "佐野ひなこ",
+          "score": 8.4,
+          "image": "images/players/佐野ひなこ.png"
+        },
+        {
+          "rank": 3,
+          "player": "滝沢和典",
+          "score": -21.0,
+          "image": "images/players/滝沢和典.png"
+        },
+        {
+          "rank": 4,
+          "player": "内川幸太郎",
+          "score": -50.8,
+          "image": "images/players/内川幸太郎.png"
         }
       ]
     }
